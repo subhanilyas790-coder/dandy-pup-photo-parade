@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start file-based routes and Vite-bundled `src/assets` media; configure deployment for the target host rather than applying a static SPA rewrite to server-rendered routes, so direct page requests and assets work in production.
