@@ -57,6 +57,7 @@ export function ReviewCarousel() {
   }, [paused]);
 
   const move = (direction: number) => setActive((current) => (current + direction + reviews.length) % reviews.length);
+  if (!review) return null;
 
   return (
     <div className="mx-auto max-w-3xl" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>

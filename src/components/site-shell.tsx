@@ -9,10 +9,6 @@ import { cn } from "@/lib/utils";
 
 const pageLinks = [
   { label: "Home", to: "/" },
-  { label: "About", to: "/about" },
-  { label: "Gallery", to: "/gallery" },
-  { label: "Services", to: "/services" },
-  { label: "Contact", to: "/contact" },
 ] as const;
 
 export function Logo({ compact = false, light = false }: { compact?: boolean; light?: boolean }) {
